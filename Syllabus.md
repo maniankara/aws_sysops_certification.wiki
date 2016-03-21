@@ -1,4 +1,4 @@
-# Detailed Syllabus is here
+# Detailed Syllabus
 ### 1. Monitoring and Metrics
 ##### (a) Monitoring and performance:
 - Understanding AWS Instance Types, Utilization And Performance00:07:51
