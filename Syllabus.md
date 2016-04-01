@@ -19,8 +19,8 @@
 ###2. HA
 #####(a) Implement scalability and elasticity:
 - Scalability And Elasticity Essentials00:10:37
-- Determining Reserved Instance Purchases Based On Business Needs00:09:02
-- Upgrading Instances Vs. Auto Scaling00:10:11
+- Determining Reserved Instance Purchases Based On Business Needs [ENT203](https://www.youtube.com/watch?v=IF4cPhvK51w) [ISM208](https://www.youtube.com/watch?v=R_0BQIeRNHw)
+- Upgrading Instances Vs. Auto Scaling [CMP201](https://www.youtube.com/watch?v=4trGuelatMI)
 - Elastic Load Balancer Sticky Sessions00:10:15
 
 #####(b) Level of fault tolerance:
@@ -100,4 +100,3 @@
 
 #####(c) Implement connectivity features:
 - AWS Direct Connect & On-premise To VPC Redundancy00:10:48
-
