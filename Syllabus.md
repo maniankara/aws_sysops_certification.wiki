@@ -1,4 +1,7 @@
-# Detailed Syllabus
+## References
+1. http://blog.rowanudell.com/how-to-get-your-aws-sysops-associate-certification/
+
+## Detailed Syllabus
 ### 1. Monitoring and Metrics
 ##### (a) Monitoring and performance:
 - Understanding AWS Instance Types, Utilization And Performance00:07:51
