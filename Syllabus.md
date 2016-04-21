@@ -4,20 +4,20 @@
 ## Detailed Syllabus
 ### 1. Monitoring and Metrics
 ##### (a) Monitoring and performance:
-- Understanding AWS Instance Types, Utilization And Performance00:07:51
-- Creating CloudWatch Alarms00:17:28
-- Installing And Configuring Monitoring Scripts for Amazon EC2 Instances00:17:20
-- Elastic Compute Cloud (EC2) Instance and System Status Checks00:04:54
-- Monitoring EBS For Performance And Availability00:14:00
-- Monitoring RDS For Performance And Availability00:09:27
-- Monitoring ElastiCache For Performance And Availability00:08:33
-- Use CloudWatch To Monitor An Instance Dedicated To Monitoring00:09:15
-- Monitoring The Elastic Load Balancer For Performance And Availability00:07:11
+- Understanding AWS Instance Types, Utilization And Performance [CMP402](https://www.youtube.com/watch?v=SZAvtbrIBAk), [PCF306](https://www.youtube.com/watch?v=7Cyd22kOqWc)
+- Creating CloudWatch Alarms [SDD418](https://www.youtube.com/watch?v=pTzv-i1uvvE)
+- Installing And Configuring Monitoring Scripts for Amazon EC2 Instances [Monitor memory and disk](http://docs.aws.amazon.com/AmazonCloudWatch/latest/DeveloperGuide/mon-scripts.html)
+- Elastic Compute Cloud (EC2) Instance and System Status Checks [Ec2 status checks](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-system-instance-status-check.html)
+- Monitoring EBS For Performance And Availability [DVO315](https://www.youtube.com/watch?v=ZaOR-ybLJF0)
+- Monitoring RDS For Performance And Availability [DAT304](https://www.youtube.com/watch?v=eHg8LD5KNC0)
+- Monitoring ElastiCache For Performance And Availability [DAT407](https://www.youtube.com/watch?v=4VfIINg9DYI)
+- Use CloudWatch To Monitor An Instance Dedicated To Monitoring [dedicated instances](https://www.youtube.com/watch?v=Rj5B--a-kvY)
+- Monitoring The Elastic Load Balancer For Performance And Availability [CMP401](https://www.youtube.com/watch?v=91TAx4fmcxk), [SDD403](https://www.youtube.com/watch?v=K-YFw9-_NPE)
 
 #####(b) Monitor and manage billing:
-- AWS Billing And Linking AWS Accounts00:03:18
-- AWS Billing Dimensions and Metrics For CloudWatch00:11:04
-- Cost Optimizing00:04:30
+- AWS Billing And Linking AWS Accounts [DMG203](https://www.youtube.com/watch?v=jDjnG97wEqI), [RMG205](https://www.youtube.com/watch?v=TA3Q1F2TWPU), [Linking accounts](https://www.youtube.com/watch?v=fLex8Qgzvpk)
+- AWS Billing Dimensions and Metrics For CloudWatch (_covered above_)
+- Cost Optimizing [ISM402](https://www.youtube.com/watch?v=i1Uq8_gt2p4)
 
 ###2. HA
 #####(a) Implement scalability and elasticity:
