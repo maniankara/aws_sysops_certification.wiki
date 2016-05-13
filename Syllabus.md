@@ -24,7 +24,7 @@
 - Scalability And Elasticity Essentials00:10:37
 - Determining Reserved Instance Purchases Based On Business Needs [ENT203](https://www.youtube.com/watch?v=IF4cPhvK51w) [ISM208](https://www.youtube.com/watch?v=R_0BQIeRNHw)
 - Upgrading Instances Vs. Auto Scaling [CMP201](https://www.youtube.com/watch?v=4trGuelatMI)
-- Elastic Load Balancer Sticky Sessions00:10:15
+- Elastic Load Balancer [Sticky Sessions](http://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/elb-sticky-sessions.html)
 
 #####(b) Level of fault tolerance:
 - High Availability With Single Instance Applications That Require Elastic IP Addresses00:05:50
