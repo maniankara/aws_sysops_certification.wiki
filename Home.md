@@ -27,7 +27,7 @@
 - Elastic Load Balancer [Sticky Sessions](http://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/elb-sticky-sessions.html)
 
 #####(b) Level of fault tolerance:
-- High Availability With Single Instance Applications That Require Elastic IP Addresses00:05:50
+- High Availability With Single Instance Applications That Require Elastic IP Addresses [BAC404](https://www.youtube.com/watch?v=XU6KDBQiwEM)
 - Understanding RDS Multi-AZ Failover00:08:35
 - Applying High Availability Bastion Host Instance00:04:20
 - Overview Of Services That Allow Access To The Underlying Operating System00:04:16
