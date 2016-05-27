@@ -36,14 +36,14 @@
 
 ###3. Analysis
 #####(a) Optimize the environment:
-- Off-loading Database Workload00:27:22
-- Pre-warming EBS Volumes00:13:17
-- Pre-warming The Elastic Load Balancer00:03:08
+- Off-loading Database Workload
+- Pre-warming EBS Volumes
+- Pre-warming The Elastic Load Balancer
 
 #####(b) Identify performance:
-- Resizing Or Changing EBS Root Volume00:08:13
-- SSL On Elastic Load Balancer00:18:10
-- Network Bottlenecks00:05:07
+- Resizing Or Changing EBS Root Volume
+- SSL On Elastic Load Balancer
+- Network Bottlenecks
 
 #####(c) Identify potential problems:
 - EBS Root Devices On Terminated Instances - Ensuring Data Durability00:09:23
