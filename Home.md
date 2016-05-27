@@ -28,7 +28,7 @@
 
 #####(b) Level of fault tolerance:
 - High Availability With Single Instance Applications That Require Elastic IP Addresses [BAC404](https://www.youtube.com/watch?v=XU6KDBQiwEM)
-- Understanding RDS Multi-AZ Failover00:08:35
+- Understanding RDS Multi-AZ Failover [DAT303](https://www.youtube.com/watch?v=fDtmCBaEQyQ)
 - Applying High Availability Bastion Host Instance00:04:20
 - Overview Of Services That Allow Access To The Underlying Operating System00:04:16
 - Elastic Load Balancer Configurations00:08:03
