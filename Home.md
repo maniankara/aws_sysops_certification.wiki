@@ -32,7 +32,7 @@
 - RDS and using [read replicas](https://aws.amazon.com/rds/details/read-replicas/)
 - Applying High Availability Bastion Host Instance
 - Overview Of Services That Allow Access To The Underlying Operating System
-- Elastic Load Balancer Configurations
+- Elastic Load Balancer Configurations [SDD423](https://www.youtube.com/watch?v=K-YFw9-_NPE)
 
 ###3. Analysis
 #####(a) Optimize the environment:
