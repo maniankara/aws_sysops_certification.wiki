@@ -36,7 +36,7 @@
 
 ###3. Analysis
 #####(a) Optimize the environment:
-- Off-loading Database Workload
+- Off-loading Database Workload [BDT316](https://www.youtube.com/watch?v=vCyvIcGJSUY)
 - Pre-warming EBS Volumes
 - Pre-warming The Elastic Load Balancer
 
