@@ -37,8 +37,8 @@
 ###3. Analysis
 #####(a) Optimize the environment:
 - Off-loading Database Workload [BDT316](https://www.youtube.com/watch?v=vCyvIcGJSUY)
-- Pre-warming EBS Volumes
-- Pre-warming The Elastic Load Balancer
+- Pre-warming EBS Volumes [STG402](https://www.youtube.com/watch?v=OuyUbvtgfDk) [SDD416](https://www.youtube.com/watch?v=xtuRD2AZt3M)
+- Pre-warming The Elastic Load Balancer 
 
 #####(b) Identify performance:
 - Resizing Or Changing EBS Root Volume
