@@ -41,7 +41,7 @@
 - Pre-warming The Elastic Load Balancer 
 
 #####(b) Identify performance:
-- Resizing Or Changing EBS Root Volume
+- Resizing Or Changing EBS Root Volume [unofficial](https://www.youtube.com/watch?v=ouYjQ3_I3BA)
 - SSL On Elastic Load Balancer
 - Network Bottlenecks
 
