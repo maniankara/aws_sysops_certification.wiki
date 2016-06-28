@@ -42,12 +42,12 @@
 
 #####(b) Identify performance:
 - Resizing Or Changing EBS Root Volume [unofficial](https://www.youtube.com/watch?v=ouYjQ3_I3BA)
-- SSL On Elastic Load Balancer
+- SSL On Elastic Load Balancer[SEC316](https://www.youtube.com/watch?v=8AODa_AazY4)
 - Network Bottlenecks
 
 #####(c) Identify potential problems:
-- EBS Root Devices On Terminated Instances - Ensuring Data Durability00:09:23
-- Troubleshooting Auto Scaling Issues00:03:40
+- EBS Root Devices On Terminated Instances - Ensuring Data Durability
+- Troubleshooting Auto Scaling Issues
 
 ###4. Deployment and provisioning
 #####(a) Cloud resources
