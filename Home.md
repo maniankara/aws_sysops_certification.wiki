@@ -52,8 +52,8 @@
 ###4. Deployment and provisioning
 #####(a) Cloud resources
 
-- OpsWorks: Overview00:10:42
-- OpsWorks: Creating Our First Stack00:17:56
+- OpsWorks: Overview[DVO301](https://www.youtube.com/watch?v=WxSu015Zgak)
+- OpsWorks: Creating Our First Stack [Getting started](https://www.youtube.com/watch?v=AQWl5jLtsTc), [OpsWorks and BeanStalk](https://www.youtube.com/watch?v=WNLIsqjkvu8)
 
 ###5. Data management
 #####(a) Creating Backups
