@@ -57,7 +57,7 @@
 
 ###5. Data management
 #####(a) Creating Backups
-- Overview Of Backing Up Services On AWS And Services That Include Backups00:11:07
+- Overview Of Backing Up Services On AWS And Services That Include Backups [Backup and disaster recovery](https://www.youtube.com/watch?v=GxRfhGxKcqw)
 - Creating And Scripting Automation For EC2 Snapshots00:20:51
 
 #####(b) Managing backups and disaster recovery
