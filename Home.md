@@ -58,23 +58,23 @@
 ###5. Data management
 #####(a) Creating Backups
 - Overview Of Backing Up Services On AWS And Services That Include Backups [Backup and disaster recovery](https://www.youtube.com/watch?v=GxRfhGxKcqw)
-- Creating And Scripting Automation For EC2 Snapshots00:20:51
+- Creating And Scripting Automation For EC2 Snapshots [doc](http://docs.aws.amazon.com/cli/latest/reference/ec2/create-snapshot.html)
 
 #####(b) Managing backups and disaster recovery
-- Quickly Recovering From Disasters00:22:32
-- Read Replicas With MySQL RDS Across Regions00:07:19
-- Storing Log Files And Backups00:08:35
+- Quickly Recovering From Disasters
+- Read Replicas With MySQL RDS Across Regions
+- Storing Log Files And Backups
 
 ###6. Security
 #####(a) Implement security policies:
-- S3 Bucket Policies00:29:50
-- Building IAM Policies 00:22:03
-- Network Access Control Lists (NACLs)00:09:55
-- Using IAM Roles With EC200:14:02
+- S3 Bucket Policies
+- Building IAM Policies 
+- Network Access Control Lists [SEC303](https://www.youtube.com/watch?v=0WI5sirOvco)
+- Using IAM Roles With EC2 [SEC305](https://www.youtube.com/watch?v=Du478i9O_mc), [SEC305 new](https://www.youtube.com/watch?v=ZhvXW-ILyPs)
 
 #####(b) Data integrity:
-- MFA On Amazon Web Services (Multifactor Authentication)00:08:12
-- Security Token Service00:11:35
+- MFA On Amazon Web Services (Multifactor Authentication)
+- Security Token Service
 
 #####(c) Shared responsibility:
 - Understanding The Shared Responsibility Model00:04:16
